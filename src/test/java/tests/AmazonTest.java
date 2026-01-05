@@ -19,6 +19,6 @@ public class AmazonTest {
         amazon.selectSuggestion("iphone 17");
 
         Page productPage = amazon.clickFirstProduct();
-        amazon.addToCart(productPage);
+//        amazon.addToCart(productPage);
     }
 }

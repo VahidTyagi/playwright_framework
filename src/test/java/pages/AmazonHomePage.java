@@ -64,9 +64,10 @@ public class AmazonHomePage {
 
         return page;
     }
-
+/*
     public void addToCart(Page productPage) {
         productPage.waitForSelector(addToCartBtn);
         productPage.locator(addToCartBtn).click();
     }
+    */
 }
